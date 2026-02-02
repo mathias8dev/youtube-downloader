@@ -1,1 +1,6 @@
 venv
+downloads
+.vscode/
+__pycache__/
+*.pyc
+*.db

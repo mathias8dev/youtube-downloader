@@ -2,6 +2,8 @@
 
 Téléchargeur de vidéos YouTube en qualité maximale. Supporte les vidéos individuelles, les chaînes complètes et les playlists.
 
+Disponible en **ligne de commande** et en **interface graphique**.
+
 ## Prérequis
 
 - Python 3.8+
@@ -40,7 +42,24 @@ source venv/bin/activate  # Linux/macOS
 pip install -r requirements.txt
 ```
 
-## Utilisation
+## Interface Graphique
+
+Lancer l'interface graphique :
+
+```bash
+source venv/bin/activate
+python gui.py
+```
+
+L'interface permet de :
+- Coller une URL YouTube
+- Choisir le dossier de sortie via un sélecteur de fichiers
+- Sélectionner le mode (vidéo, chaîne, playlist)
+- Configurer le nombre de segments parallèles
+- Activer/désactiver les sous-titres et miniatures
+- Suivre la progression en temps réel
+
+## Ligne de Commande
 
 ### Télécharger une vidéo
 

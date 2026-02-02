@@ -150,7 +150,7 @@ def download_channel(channel_url: str, output_dir: str, limit: int = None, fragm
                 print()
 
                 # Confirmation
-                response = input(f"Voulez-vous télécharger ces vidéos? (o/n): ")
+                response = input("Voulez-vous télécharger ces vidéos? (o/n): ")
                 if response.lower() not in ["o", "oui", "y", "yes"]:
                     print("Téléchargement annulé.")
                     return False
